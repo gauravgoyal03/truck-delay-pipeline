@@ -36,7 +36,9 @@ def cast_datetimes(tables: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
 
     dfs["traffic_df"]["date"] = pd.to_datetime(dfs["traffic_df"]["date"])
     dfs["schedule_df"]["departure_date"] = pd.to_datetime(dfs["schedule_df"]["departure_date"])
-    dfs["schedule_df"]["estimated_arrival"] = pd.to_datetime(dfs["schedule_df"]["estimated_arrival"])
+    dfs["schedule_df"]["estimated_arrival"] = pd.to_datetime(
+        dfs["schedule_df"]["estimated_arrival"]
+    )
 
     return dfs
 
