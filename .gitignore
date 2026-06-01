@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — keep sample CSVs, ignore full training data
+data/Training_data/
+data/*.sql
+data/Database_backup/
+*.zip
+
+# AWS credentials — NEVER commit these
+.aws/
+credentials
+config
+*.pem
+*.key
+
+# Hopsworks API key
+hopsworks_key.txt
+.hw_api_key
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log

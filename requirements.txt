@@ -1,0 +1,21 @@
+# Core data stack
+pandas==1.5.3
+numpy==1.23.5
+
+# Visualisation
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Database connectors (required for cloud / RDS mode only)
+pymysql==1.1.0
+psycopg2-binary==2.9.7
+
+# Feature store (required for Hopsworks mode only)
+hopsworks==3.2.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: dev / linting
+flake8>=6.0.0
